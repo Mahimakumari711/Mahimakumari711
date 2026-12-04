@@ -33,9 +33,17 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Mahimakumari711&icon=0&color=0)](https://visitcount.itsvg.in)
-
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 Watch snake eating my github contributions 
 ![Snake animation](https://github.com/Mahimakumari711/Mahimakumari711/blob/output/github-contribution-grid-snake-dark.svg)
+
+## 🐟 Daily Koi
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="./koi/koi.gif" width="900" height="400" alt="Daily Koi">
+    </td>
+  </tr>
+</table>
