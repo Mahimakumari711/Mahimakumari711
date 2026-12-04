@@ -43,7 +43,7 @@ Watch snake eating my github contributions
 <table>
   <tr>
     <td align="center">
-      <img src="./koi/koi.gif" width="800" height="500" alt="Daily Koi">
+      <img src="./koi/koi.gif" width="790" height="500" alt="Daily Koi">
     </td>
   </tr>
 </table>
